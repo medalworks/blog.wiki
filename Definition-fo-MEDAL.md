@@ -1,0 +1,1 @@
+As its name, medal awards the contributors who have accomplished sponsor's Objective.
